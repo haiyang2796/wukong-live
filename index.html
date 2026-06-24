@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>悟空直播</title>
+
+<style>
+body{
+  margin:0;
+  overflow:hidden;
+  font-family:Arial;
+}
+
+/* ✅ 超稳定背景（纯CSS，不会挂） */
+.bg{
+  position:fixed;
+  width:100%;
+  height:100%;
+  background:
+    radial-gradient(circle at 30% 20%, #2563eb55, transparent 40%),
+    radial-gradient(circle at 70% 60%, #a855f755, transparent 40%),
+    linear-gradient(#0b1220,#000);
+  z-index:0;
+}
+
+/* 光晕点（增强可见性） */
+.glow{
+  position:absolute;
+  width:300px;
+  height:300px;
+  background:rgba(59,130,246,0.15);
+  filter:blur(80px);
+  top:20%;
+  left:20%;
+  border-radius:50%;
+}
+
+/* 内容层 */
+.center{
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  text-align:center;
+  color:white;
+  z-index:2;
+}
+
+/* LOGO（不用外链，防止加载失败） */
+.logo{
+  width:95px;
+  height:95px;
+  border-radius:20px;
+  margin-bottom:10px;
+  background:linear-gradient(135deg,#fff,#ddd);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:40px;
+}
+
+/* 标题 */
+.title{
+  font-size:26px;
+  font-weight:bold;
+}
+
+/* 说明 */
+.desc{
+  font-size:13px;
+  opacity:0.8;
+  margin-top:6px;
+}
+
+/* 点击层 */
+.tap{
+  position:fixed;
+  width:100%;
+  height:100%;
+  top:0;
+  left:0;
+  z-index:5;
+}
+</style>
+</head>
+
+<body>
+
+<div class="bg"></div>
+<div class="glow"></div>
+
+<div class="tap" onclick="go()"></div>
+
+<div class="center">
+
+  <!-- 🐵 用字符替代LOGO（100%不会白） -->
+  <div class="logo">🐵</div>
+
+  <div class="title">悟空直播</div>
+  <div class="desc">点击任意位置进入下载</div>
+
+</div>
+
+<script>
+
+/* 🔗 下载地址 */
+function go(){
+  window.location.href =
+  "https://xcusbdvy.schaiv.cn/rwptqtw.html?tag=ji9u2shpin0602";
+}
+
+</script>
+
+</body>
+</html>
